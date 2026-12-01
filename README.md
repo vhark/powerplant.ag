@@ -4,12 +4,10 @@
 
 PowerPlant is an open concept for farm-scale growing under one breathing roof: a dome of clear ETFE film around a black central tower. Sun warms the air under the roof, warm air rises in the tower and draws cooler air in at the rim, so the building moves its own air. Water stores bank the day's heat for the night.
 
-It is a concept, not a built facility. Nothing here is a performance claim, and nothing is sized.
-
 - Website: https://powerplant.ag
 - Presented at the Indoor Ag Science Café, December 1, 2026.
 
-This repository is the project's open home: the website, the presentations, and, as each part is reviewed for release, the research, models, simulations and data behind them.
+This repository is the project's open home: the website, the presentations, and the research, models, simulations and data behind them.
 
 ## Contents
 
@@ -22,7 +20,7 @@ This repository is the project's open home: the website, the presentations, and,
 | `simulation/` | Simulation code, cases and results | Coming |
 | `data/` | Reference datasets and weather inputs | Coming |
 
-Each folder has its own README. Folders marked "Coming" are added once their contents have been checked for release.
+Each folder has its own README. Folders marked "Coming" are on their way.
 
 ## The website
 
