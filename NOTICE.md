@@ -1,6 +1,6 @@
 # Third-party material
 
-`index.html` embeds the material below. It is not covered by this repository's `LICENSE` or `LICENSE-CONTENT`; each item keeps its own licence.
+`website/index.html` embeds the material below. It is not covered by this repository's `LICENSE` or `LICENSE-CONTENT`; each item keeps its own licence.
 
 ## Fonts
 

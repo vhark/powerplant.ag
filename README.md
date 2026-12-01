@@ -9,19 +9,24 @@ It is a concept, not a built facility. Nothing here is a performance claim, and 
 - Website: https://powerplant.ag
 - Presented at the Indoor Ag Science Café, December 1, 2026.
 
-## What is here
+This repository is the project's open home: the website, the presentations, and, as each part is reviewed for release, the research, models, simulations and data behind them.
 
-| Path | What |
-|---|---|
-| `index.html` | The site: the presentation as one self-contained page (3D scenes, images and fonts are embedded) |
-| `404.html` | Not-found page |
-| `favicon.svg` | Site icon |
-| `CNAME` | The custom domain for GitHub Pages |
-| `NOTICE.md` | Third-party fonts, code and photographs, with their licences |
+## Contents
 
-In the presentation, use the arrow keys or click to advance, and `G` for all slides. Each slide has its own address, such as `https://powerplant.ag/#reveal`.
+| Folder | What | Status |
+|---|---|---|
+| [`website/`](website/) | The site at powerplant.ag: the presentation as one self-contained page | Published |
+| `presentations/` | Slide decks of talks, with download links | Coming |
+| `research/` | Research notes and the evidence behind each claim | Coming |
+| `models/` | Architectural and BIM concept models (IFC), and CAD | Coming |
+| `simulation/` | Simulation code, cases and results | Coming |
+| `data/` | Reference datasets and weather inputs | Coming |
 
-The research, CAD files and simulations will be released here as each part is reviewed.
+Each folder has its own README. Folders marked "Coming" are added once their contents have been checked for release.
+
+## The website
+
+`website/` is deployed to GitHub Pages by [`.github/workflows/pages.yml`](.github/workflows/pages.yml) on every push to `main` that changes it. In the presentation, use the arrow keys or click to advance, and `G` for all slides. Each slide has its own address, such as `https://powerplant.ag/#reveal`.
 
 ## Contributing
 
@@ -29,6 +34,6 @@ Open an issue with a question, a correction or an idea, or write to vince.h@grow
 
 ## Licences
 
-Code: GPL-3.0 (`LICENSE`). Text, drawings, images and models by the project: CC BY-SA 4.0 (`LICENSE-CONTENT`). Third-party fonts, code and photographs keep their own licences, listed in `NOTICE.md`.
+Code: GPL-3.0 (`LICENSE`). Text, drawings, images and models by the project: CC BY-SA 4.0 (`LICENSE-CONTENT`). Third-party fonts, code, photographs and video keep their own licences, listed in `NOTICE.md`.
 
 Vince Harkiewicz · Grownetics
