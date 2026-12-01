@@ -14,7 +14,7 @@ This repository is the project's open home: the website, the presentations, and 
 | Folder | What | Status |
 |---|---|---|
 | [`website/`](website/) | The site at powerplant.ag: the presentation as one self-contained page | Published |
-| `presentations/` | Slide decks of talks, with download links | Coming |
+| [`presentations/`](presentations/) | Slide decks of talks, with download links | Published |
 | `research/` | Research notes and the evidence behind each claim | Coming |
 | `models/` | Architectural and BIM concept models (IFC), and CAD | Coming |
 | `simulation/` | Simulation code, cases and results | Coming |

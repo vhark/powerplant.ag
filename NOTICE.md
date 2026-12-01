@@ -1,6 +1,6 @@
 # Third-party material
 
-`website/index.html` embeds the material below. It is not covered by this repository's `LICENSE` or `LICENSE-CONTENT`; each item keeps its own licence.
+`website/index.html` and the decks listed in `presentations/` embed the material below. It is not covered by this repository's `LICENSE` or `LICENSE-CONTENT`; each item keeps its own licence.
 
 ## Fonts
 
@@ -41,3 +41,7 @@ Other images, used with permission and not under this repository's licences:
 | Qanat, hypocaust, Montreuil postcard, Morse patent drawing, Trombe wall, Houweling’s | Supplied by the founder |
 
 Concept images of the PowerPlant model are the project's own (CC BY-SA 4.0).
+
+## Decks
+
+Each deck in `presentations/` lists its photographs, authors and licences on its credits slide (slide 76 of deck 3.2). The material above applies to the deck as well. It also uses three web photographs (container farm, glasshouse, gantry: Nebula Grow, ruralradio.com, Logiqs), used with permission and not under this repository's licences. The deck's fonts, Switzer and IBM Plex Mono, are not embedded.
